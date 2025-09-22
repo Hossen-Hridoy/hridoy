@@ -1,5 +1,11 @@
 <h1 align="center">Hi 👋, I'm Md.Hossen Hridoy</h1>
-<h3 align="center">A learn app developer from Bangladesh</h3>
+<h3 align="center">A learn apps developer from Bangladesh</h3>
+
+- 🔭 I’m currently working on **Android app development**
+
+- 🌱 I’m currently learning **Kotlin**
+
+- 📫 How to reach me **mdhossenhridoy2004@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
